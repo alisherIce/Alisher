@@ -14,4 +14,4 @@ Open http://127.0.0.1:4173. Stop the server with Ctrl+C. React and ReactDOM are 
 
 ## Deployment
 
-This is a static site served from the `Capstone` folder in the `Alisher` repository on GitHub Pages. Node.js is used only for the local development server. Browser notes and theme preference are stored on the visitor's device; the page does not send them to a server.
+This is a static site served from the `Capstone` folder in the `Alisher` repository on GitHub Pages. Links to the weekly coursework continue to use the existing [Web-Programming archive](https://alisherice.github.io/Web-Programming/). Node.js is used only for the local development server. Browser notes and theme preference are stored on the visitor's device; the page does not send them to a server.
